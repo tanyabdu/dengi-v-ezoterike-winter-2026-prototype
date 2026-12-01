@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120b0d">
+  <meta name="description" content="Интерактивный гид по дресс-коду Большого зимнего сбора клуба «Деньги в эзотерике»: богемный шик, салон, будуар и эзотерический сеанс.">
+  <title>Дресс-код — Большой зимний сбор клуба</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Montserrat:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dress-code.css?v=20261201-1">
+  <script src="dress-code.js?v=20261201-1" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#guide">К выбору образа</a>
+
+  <header class="topbar shell">
+    <a class="brand" href="index.html"><span class="brand__mark">Д</span><span>Деньги в эзотерике</span></a>
+    <a class="back-link" href="index.html">← На сайт события</a>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero__copy">
+        <p class="eyebrow">12–13 декабря · Москва</p>
+        <h1>Дресс-код:<br><em>эзотерический салон</em></h1>
+        <p class="hero__lead">Не костюмированная вечеринка, а вечерний образ с характером. Выберите одну из четырёх эстетик — или смешайте две.</p>
+        <div class="hero__note"><span aria-hidden="true">✦</span><p>Покупать всё новое не нужно. Достаточно базового вечернего образа, выразительной фактуры и одного акцента.</p></div>
+      </div>
+      <div class="hero__ornament" aria-hidden="true"><span>✦</span><span>☾</span><span>✦</span></div>
+    </section>
+
+    <section class="guide shell" id="guide" aria-labelledby="guide-title">
+      <div class="section-heading">
+        <p class="eyebrow">Найдите свой характер</p>
+        <h2 id="guide-title">Как вы хотите выглядеть?</h2>
+        <p>Нажмите на настроение — покажем палитру, детали и три готовые формулы образа.</p>
+      </div>
+
+      <div class="style-tabs" role="tablist" aria-label="Варианты дресс-кода">
+        <button class="style-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="style-boho" id="tab-boho" data-style="boho"><span>01</span>Богемный шик</button>
+        <button class="style-tab" type="button" role="tab" aria-selected="false" aria-controls="style-salon" id="tab-salon" data-style="salon"><span>02</span>Салон</button>
+        <button class="style-tab" type="button" role="tab" aria-selected="false" aria-controls="style-boudoir" id="tab-boudoir" data-style="boudoir"><span>03</span>Будуар</button>
+        <button class="style-tab" type="button" role="tab" aria-selected="false" aria-controls="style-seance" id="tab-seance" data-style="seance"><span>04</span>Эзотерический сеанс</button>
+      </div>
+
+      <div class="style-panels">
+        <article class="style-panel is-active" id="style-boho" role="tabpanel" aria-labelledby="tab-boho" data-panel="boho">
+          <div class="style-panel__visual"><img src="assets/dress-code/bohemian-chic.webp" alt="Пример образа в эстетике богемного шика: бордовое платье, бархатный жакет и золотые украшения" width="960" height="1200"></div>
+          <div class="style-panel__body">
+            <p class="style-panel__number">01</p><p class="eyebrow">Свобода + роскошь</p><h3>Богемный шик</h3>
+            <p class="style-panel__intro">Для тех, кому хочется движения, фактур и собранной небрежности. Свободный силуэт, но каждая деталь выглядит намеренно.</p>
+            <div class="palette" aria-label="Палитра: бордо, слива, шоколад, золото, кремовый"><i style="--swatch:#6b1224"></i><i style="--swatch:#4e294f"></i><i style="--swatch:#3a261f"></i><i style="--swatch:#b58a45"></i><i style="--swatch:#eadcc7"></i></div>
+            <div class="formula-grid">
+              <div><strong>Вариант 1</strong><p>Платье макси + бархатный жакет + ботильоны</p></div>
+              <div><strong>Вариант 2</strong><p>Широкие брюки + шёлковая блуза + длинное кимоно</p></div>
+              <div><strong>Вариант 3</strong><p>Юбка в пол + лаконичный топ + многоярусные украшения</p></div>
+            </div>
+            <div class="details"><div><span>Работает</span><p>Бархат, шифон, жаккард, бахрома, винтажное золото, крупные серьги.</p></div><div><span>Не надо</span><p>Фестивальный бохо, ковбойские детали, цветочный венок и всё сразу.</p></div></div>
+          </div>
+        </article>
+
+        <article class="style-panel" id="style-salon" role="tabpanel" aria-labelledby="tab-salon" data-panel="salon" hidden>
+          <div class="style-panel__visual"><img src="assets/dress-code/salon.webp" alt="Пример салонного образа: изумрудный бархатный костюм и шёлковая блуза" width="960" height="1200" loading="lazy"></div>
+          <div class="style-panel__body">
+            <p class="style-panel__number">02</p><p class="eyebrow">Интеллект + статус</p><h3>Салон</h3>
+            <p class="style-panel__intro">Образ хозяйки литературного или художественного салона: собранный, выразительный и комфортный для долгих разговоров.</p>
+            <div class="palette" aria-label="Палитра: изумрудный, бордо, чёрный, слоновая кость, золото"><i style="--swatch:#0d493b"></i><i style="--swatch:#651528"></i><i style="--swatch:#151112"></i><i style="--swatch:#e7dac6"></i><i style="--swatch:#bd934f"></i></div>
+            <div class="formula-grid">
+              <div><strong>Вариант 1</strong><p>Бархатный брючный костюм + шёлковая блуза</p></div>
+              <div><strong>Вариант 2</strong><p>Платье-футляр миди + длинный жакет + брошь</p></div>
+              <div><strong>Вариант 3</strong><p>Широкие брюки + топ с драпировкой + серьги-акцент</p></div>
+            </div>
+            <div class="details"><div><span>Работает</span><p>Чёткий силуэт, бархат, шёлк, брошь, лоферы или устойчивый каблук.</p></div><div><span>Не надо</span><p>Офисный костюм без акцента, строгая белая рубашка и деловая сумка.</p></div></div>
+          </div>
+        </article>
+
+        <article class="style-panel" id="style-boudoir" role="tabpanel" aria-labelledby="tab-boudoir" data-panel="boudoir" hidden>
+          <div class="style-panel__visual"><img src="assets/dress-code/boudoir.webp" alt="Пример будуарного образа для события: атласное платье и длинный бархатный жакет" width="960" height="1200" loading="lazy"></div>
+          <div class="style-panel__body">
+            <p class="style-panel__number">03</p><p class="eyebrow">Мягкость + чувственность</p><h3>Будуар</h3>
+            <p class="style-panel__intro">Не бельевой образ, а игра мягких линий и тактильных тканей. Чувственно, но уместно для публичного мероприятия.</p>
+            <div class="palette" aria-label="Палитра: пыльная роза, шампань, винный, чёрный, золото"><i style="--swatch:#b98686"></i><i style="--swatch:#d4b69d"></i><i style="--swatch:#6a1023"></i><i style="--swatch:#171213"></i><i style="--swatch:#b58a45"></i></div>
+            <div class="formula-grid">
+              <div><strong>Вариант 1</strong><p>Атласное платье миди + длинный бархатный жакет</p></div>
+              <div><strong>Вариант 2</strong><p>Топ с кружевной отделкой + палаццо + серьги с жемчугом</p></div>
+              <div><strong>Вариант 3</strong><p>Платье с драпировкой + накидка-кимоно + закрытые туфли</p></div>
+            </div>
+            <div class="details"><div><span>Работает</span><p>Атлас, мягкий бархат, драпировки, жемчуг, кружево как небольшая деталь.</p></div><div><span>Не надо</span><p>Пеньюар без нижнего слоя, прозрачное бельё и образ «я только из спальни».</p></div></div>
+          </div>
+        </article>
+
+        <article class="style-panel" id="style-seance" role="tabpanel" aria-labelledby="tab-seance" data-panel="seance" hidden>
+          <div class="style-panel__visual"><img src="assets/dress-code/seance.webp" alt="Пример образа для эзотерического сеанса: чёрное бархатное платье и украшение под старое золото" width="960" height="1200" loading="lazy"></div>
+          <div class="style-panel__body">
+            <p class="style-panel__number">04</p><p class="eyebrow">Тайна + сила</p><h3>Эзотерический сеанс</h3>
+            <p class="style-panel__intro">Тёмный, графичный и немного церемониальный образ. Мистику создаёт не реквизит, а силуэт, фактура и украшение.</p>
+            <div class="palette" aria-label="Палитра: чёрный, чернильный, тёмная слива, бордо, старое золото"><i style="--swatch:#111113"></i><i style="--swatch:#182036"></i><i style="--swatch:#3e203e"></i><i style="--swatch:#651528"></i><i style="--swatch:#a67b3f"></i></div>
+            <div class="formula-grid">
+              <div><strong>Вариант 1</strong><p>Чёрное бархатное платье + одно крупное украшение</p></div>
+              <div><strong>Вариант 2</strong><p>Комбинезон + прозрачный верхний слой + кольца</p></div>
+              <div><strong>Вариант 3</strong><p>Тёмная юбка макси + топ с объёмными рукавами + ботильоны</p></div>
+            </div>
+            <div class="details"><div><span>Работает</span><p>Матовый бархат, сетка, высокий ворот, старое золото, необычные кольца.</p></div><div><span>Не надо</span><p>Шляпа ведьмы, театральный грим, плащ до пола и хеллоуинский костюм.</p></div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mix shell" aria-labelledby="mix-title">
+      <div class="section-heading"><p class="eyebrow">Можно смешивать</p><h2 id="mix-title">Формула без ошибки</h2></div>
+      <div class="mix__formula"><div><strong>1</strong><span>базовый вечерний силуэт</span></div><b>+</b><div><strong>1</strong><span>выразительная фактура</span></div><b>+</b><div><strong>1</strong><span>акцент с характером</span></div></div>
+      <div class="mix__examples">
+        <p><span>Например:</span> чёрное платье + бархатный жакет + винтажные серьги.</p>
+        <p><span>Или:</span> широкие брюки + атласный топ + крупное кольцо.</p>
+      </div>
+    </section>
+
+    <section class="practical">
+      <div class="shell practical__grid">
+        <div class="section-heading"><p class="eyebrow">Важно на два дня</p><h2>Красиво — и можно жить</h2></div>
+        <ul>
+          <li><strong>Обувь.</strong> Устойчивая и уже разношенная: в программе много движения.</li>
+          <li><strong>Слой.</strong> Жакет, кимоно или накидка пригодятся при смене температуры.</li>
+          <li><strong>Фото.</strong> Лучше крупная фактура и цельный цвет, чем мелкий контрастный принт.</li>
+          <li><strong>Главное.</strong> Вы должны узнавать себя в зеркале, а не играть чужую роль.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="final-cta shell">
+      <p class="eyebrow">Коротко</p><h2>Бархат, глубокие цвета, золото и одна деталь, которая рассказывает о вас.</h2>
+      <a class="button" href="#guide">Выбрать эстетику ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer shell"><span>Большой зимний сбор клуба</span><a href="index.html">event.klimovaa.ru</a></footer>
+</body>
+</html>
